@@ -3,12 +3,11 @@ from __future__ import annotations
 import os
 from pathlib import Path
 from types import EllipsisType
-from typing import Any, cast
+from typing import Any, ClassVar, cast
 from weakref import WeakValueDictionary
 
 import nexusformat
 import pydantic
-from ophyd import ClassVar
 
 from ._nxdl_parser import ParsedField, ParsedGroup, parse_schema_from_nxdl_xml
 from .nx_attribute import (

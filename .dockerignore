@@ -1,0 +1,12 @@
+# Keep .git: setuptools_scm needs it to version the package.
+.venv/
+**/__pycache__/
+**/*.pyc
+build/
+dist/
+docs/
+tests/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+cov.xml
